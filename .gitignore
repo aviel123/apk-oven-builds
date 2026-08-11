@@ -1,0 +1,12 @@
+*.iml
+.gradle
+/local.properties
+/build
+/app/build
+/app/google-services.json
+.idea
+
+# חתימה — לעולם לא נכנס לגיט
+keystore.properties
+*.jks
+*.keystore

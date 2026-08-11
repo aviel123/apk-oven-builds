@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">הבית שלנו</string>
+    <string name="widget_title">משימות פתוחות</string>
+    <string name="widget_empty">אין משימות פתוחות</string>
+    <string name="widget_refresh">רענן</string>
+    <string name="widget_add">הוסף משימה</string>
+    <string name="widget_done">סמן כבוצע</string>
+    <string name="widget_description">המשימות הפתוחות של הבית, ישירות במסך הבית</string>
+</resources>

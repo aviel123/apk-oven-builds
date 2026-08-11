@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ברירת מחדל: המכשיר לא תומך בצבע דינמי (מתחת ל-Android 12) -->
+<resources>
+    <color name="widget_accent">#1CA3D8</color>
+    <color name="widget_on_accent">#FFFFFF</color>
+    <color name="widget_background">#FFFFFF</color>
+    <color name="widget_border">#CBE3ED</color>
+    <color name="widget_item_background">#F2FAFD</color>
+    <color name="widget_text">#10232C</color>
+    <color name="widget_text_dim">#5E7B89</color>
+</resources>
